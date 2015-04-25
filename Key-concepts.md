@@ -11,6 +11,9 @@ In this game every player (computer or human) presides over the destiny of a tri
  * *growth* is the increase of influence power per turn (as a simple percentage of current power value applied every turn)
   * shown (+x/turn) next to current source power
   * if the empire pays a tribute to another a part of its growth goes to the other empire
+ * *health* is the limit to power growth
+  * increased chance of disaster when power is growing above health
+  * reduce power to half of health when a disease strikes
  * *stability* is the limit to the area covered by influence, as a number of tiles
   * detailed in policies screen
  * *instability* is the missing stability and a chance for revolt when superior to a tile influence
